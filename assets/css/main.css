@@ -1,5 +1,5 @@
 @import url(fontawesome-all.min.css);
-@import url(https://fonts.googleapis.com/css2?family=Righteous&display=swap rel=stylesheet>);
+@import url(https://fonts.googleapis.com/css2?family=Righteous&display=swap);
 
 /*
 	Forty by HTML5 UP
@@ -117,7 +117,7 @@ input, select, textarea {
 
 	body, input, select, textarea {
 		color: #ffffff;
-		font-family: "Righteous", Helvetica, sans-serif;
+		font-family: "Righteous", sans-serif !important;
 		font-size: 17pt;
 		font-weight: 300;
 		letter-spacing: 0.025em;
@@ -3950,3 +3950,7 @@ input, select, textarea {
 			opacity: 1;
 			visibility: visible;
 		}
+		#contact > .inner > :nth-child(1) {
+    border-right: 0 !important;
+    width: 100% !important;
+}
